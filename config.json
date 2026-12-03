@@ -1,0 +1,53 @@
+{
+  "group_id": "AI26-EA",
+  "pilots": ["AI26-EA-A", "AI26-EA-B"],
+  "mcp_url": "https://game.spacemolt.com/mcp/v2",
+  "db_path": "logs/mas_memory.sqlite3",
+  "llm_provider": "groq",
+  "llm_model": "openai/gpt-oss-20b",
+  "budget_caps": {
+    "max_requests": 300,
+    "max_tokens": 250000,
+    "max_requests_per_60s": 2
+  },
+  "safety": {
+    "max_cargo": 50,
+    "min_fuel": 10,
+    "combat": false,
+    "external_transfers": false
+  },
+  "workers": {
+    "mining": {
+      "url": "http://127.0.0.1:9999",
+      "port": 9999
+    },
+    "trading": {
+      "url": "http://127.0.0.1:9998",
+      "port": 9998
+    }
+  },
+  "loop": {
+    "interval_seconds": 65,
+    "max_observation_age_seconds": 90,
+    "worker_timeout_seconds": 300,
+    "max_cycles": 0
+  },
+  "gameplay": {
+    "mine_quantity": 5,
+    "sell_threshold_ore": 10,
+    "mine_target_id": "commerce_fields",
+    "dock_id": "grand_exchange_station",
+    "travel_target_id": null,
+    "dock_poi_id": "grand_exchange",
+    "mine_calls": 3,
+    "default_ore_item": "copper_ore"
+  },
+  "pricing": {
+    "markup": 0,
+    "min_price": {
+      "copper_ore": 10,
+      "iron_ore": 8,
+      "default": 5
+    }
+  }
+}
